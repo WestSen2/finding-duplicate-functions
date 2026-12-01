@@ -71,7 +71,7 @@ The report is the end of the default workflow. Ask separately if you want a spec
 The skill guide contains the full procedure and evidence rules. The core commands are:
 
 ```bash
-SKILL_DIR="$HOME/.config/agents/skills/finding-duplicate-functions"
+SKILL_DIR="$HOME/.kimi-code/skills/finding-duplicate-functions"
 SOURCE_DIR="/path/to/project/src"
 WORK_DIR="/path/to/analysis-output"
 
