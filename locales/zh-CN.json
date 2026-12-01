@@ -1,0 +1,16 @@
+{
+  "displayName": "查找重复函数",
+  "shortDescription": "查找 JavaScript 和 TypeScript 代码中的语义重复函数",
+  "longDescription": "分析 JavaScript 和 TypeScript 代码库，找出名称或实现不同但用途相同的函数。提取候选项，分批比较，并生成包含证据和整合建议的 Markdown 报告。",
+  "developerName": "Jesse Vincent；由 WestSen2 移植到 Kimi",
+  "tryPrompts": [
+    "查找这个 TypeScript 仓库中的重复函数，并排列出最值得优先整合的候选项。",
+    "审查这些 JavaScript 模块中用途相同的函数，并编写一份 Markdown 报告。"
+  ],
+  "skillOverrides": {
+    "finding-duplicate-functions": {
+      "displayName": "查找重复函数",
+      "description": "查找 JavaScript 和 TypeScript 代码中的语义重复函数"
+    }
+  }
+}

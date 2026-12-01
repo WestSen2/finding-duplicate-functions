@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "finding-duplicate-functions",
+  "version": "0.1.0",
+  "description": "Find same-intent JavaScript and TypeScript functions with different implementations and produce an evidence-based Markdown report.",
+  "keywords": [
+    "duplicate code",
+    "JavaScript",
+    "TypeScript",
+    "refactoring",
+    "code analysis"
+  ],
+  "author": "Jesse Vincent; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Finding Duplicate Functions",
+    "shortDescription": "Find semantic duplicates across JavaScript and TypeScript code",
+    "longDescription": "Analyze JavaScript and TypeScript codebases for functions that serve the same intent despite different names or implementations. Extract candidates, compare them in batches, and produce a Markdown report with evidence and consolidation recommendations.",
+    "developerName": "Jesse Vincent; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/obra/superpowers-lab/tree/51111f74f24058117752d9aa917cb19859f8ec86/skills/finding-duplicate-functions",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Find duplicate functions in this TypeScript repository and rank the best consolidation candidates.",
+      "Audit these JavaScript modules for same-intent functions and write a Markdown report."
+    ],
+    "skillOverrides": {
+      "finding-duplicate-functions": {
+        "displayName": "Finding Duplicate Functions",
+        "description": "Find semantic duplicates across JavaScript and TypeScript code"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
